@@ -19,7 +19,7 @@ def get_positive_number(prompt):
         try:
             value = float(raw)
         except ValueError:
-            print("  -> Please enter a number, e.g. 1780")
+            print("  -> Please enter a number, e.g. 2000")
             continue
         if value < 0:
             print("  -> The number can't be negative.")
